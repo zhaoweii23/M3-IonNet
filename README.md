@@ -16,7 +16,7 @@ python Feature_generate.py
 It needs to be replaced with the corresponding test file.
 
 4. Model training:
-python MTLION_main.py
+python M³-IonNet_main.py
 
 
 Want to use the prepared data? Download here!  
